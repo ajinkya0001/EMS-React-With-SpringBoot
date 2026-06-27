@@ -101,4 +101,4 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Contact
 
-- LinkedIn: [Mangesh Yadav](https://www.linkedin.com/in/your-profile)
+- LinkedIn: [Ajinkya Jadkar](https://www.linkedin.com/in/ajinkya-jadkar-6b4b6b229)
